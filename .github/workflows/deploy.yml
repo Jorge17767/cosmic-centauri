@@ -24,7 +24,7 @@ jobs:
       - name: Configure AWS Credentials
         uses: aws-actions/configure-aws-credentials@v4
         with:
-          role-to-assume: arn:aws:iam::123456789012:role/github-actions-deploy-role
+          role-to-assume: arn:aws:iam::789570911722:role/GitHubActionsRole
           aws-region: eu-central-1
 
       - name: Verify identity
