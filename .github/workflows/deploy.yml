@@ -31,4 +31,4 @@ jobs:
         run: aws sts get-caller-identity
 
       - name: Deploy to S3
-        run: aws s3 sync ./dist s3://cosmic-centauri --delete
+        run: aws s3 sync ./dist s3://jorge17767-cosmic-centauri --delete
